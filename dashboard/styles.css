@@ -1,0 +1,124 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #e7e7e7;
+  color: #333;
+}
+
+header {
+  background: transparent;
+  color: #fff;
+  padding: 20px;
+}
+.nav{
+  display: flex;
+  justify-content: space-between;
+}
+.PM{
+  background-color: #0890eb;
+  padding: 5px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+.nav a{
+  list-style: none;
+  text-decoration: none;
+  color: grey;
+  margin: 5px;
+}
+header h1 {
+  margin: 0;
+  font-size: 1.8em;
+}
+
+.stats {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  margin-top: 10px;
+  justify-content: center;
+  justify-items: center;
+}
+
+.stat {
+  background: whitesmoke;
+  color: black;
+  padding: 10px 15px;
+  border-radius: 5px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 5px 5px black;
+}
+
+.stat span {
+  font-weight: bold;
+  color: black;
+  font-size: larger;
+}
+
+main {
+  padding: 20px;
+}
+
+h2 {
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+table th, table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+table th {
+  background: #ecf0f1;
+}
+
+.stable {
+  color: rgb(5, 128, 5);
+  font-weight: bold;
+ 
+
+}
+
+.watch {
+  color: orange;
+  font-weight: bold;
+}
+
+.critical {
+  color: red;
+  font-weight: bold;
+}
+
+button {
+  padding: 6px 12px;
+  border: none;
+  background: #3498db;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+.alerts ul {
+  list-style: none;
+  padding: 0;
+}
+
+.alerts li {
+  padding: 5px;
+  margin-bottom: 0px;
+}

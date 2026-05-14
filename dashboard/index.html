@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Monitoring Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="PM">
+        PM-WARD
+</div>
+      <div>
+        <a href="#" style="background-color:rgb(121, 188, 231); color: blue; padding: 5px; border-radius: 10px; font-size: bold;">Overview</a>
+                <a href="#">Detailed</a>
+        <a href="#">Dashboard</a>
+        <a href="#">Alert</a>
+
+
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat">Active Patients: <span>8</span></div>
+      <div class="stat">Critical Alerts: <span style="color: red;">1</span></div>
+      <div class="stat">Avg Heart Rate: <span>78 bpm</span></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="patients">
+      <h2>Patients</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Bed</th>
+            <th>Name</th>
+            <th>HR</th>
+            <th>BP</th>
+            <th>SpO₂</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Jane Doe</td>
+            <td>82</td>
+            <td>120/80</td>
+            <td>98%</td>
+            <td class="stable">Stable</td>
+            <td> <button>edit</button>
+                <button>Delete</button>
+                <button>recent</button></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>John Smith</td>
+            <td>110</td>
+            <td>145/95</td>
+            <td>92%</td>
+            <td class="watch">Watch</td>
+            <td> <button>edit</button>
+                <button>Delete</button>
+                <button>recent</button></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Mary Lee</td>
+            <td>60</td>
+            <td>110/70</td>
+            <td>99%</td>
+            <td class="stable">Stable</td>
+            <td> <button>edit</button>
+                <button>Delete</button>
+                <button>recent</button></td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Ali Khan</td>
+            <td>138</td>
+            <td>190/110</td>
+            <td>86%</td>
+            <td class="critical">Critical</td>
+            <td>
+                <button>edit</button>
+                <button>Delete</button>
+                <button>recent</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="alerts">
+      <h2>Recent Alerts</h2>
+      <ul>
+        <li>Bed 4 — High BP and low SpO₂</li>
+        <li>Bed 2 — Elevated heart rate</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
